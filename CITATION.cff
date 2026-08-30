@@ -1,0 +1,20 @@
+cff-version: 1.0.0
+message: "If you use this framework in your research, please cite it as below."
+authors:
+  - alias: "alekssan8183269-lang"
+title: "Crystal Selection Framework: Multi-Agent AI System for Semiconductor Optimization and Topological Crystal Scouting"
+version: "1.0.0"
+date-released: "2026-08-05"
+license: "GPL-3.0"
+repository-code: "https://github.com"
+keywords:
+  - "crystal selection"
+  - "multi-agent systems"
+  - "semiconductors"
+  - "green computing"
+  - "finops"
+  - "topological physics"
+  - "materials science"
+  - "bio-mimetic"
+abstract: >-
+  A multi-agent AI framework for topological crystal selection and semiconductor optimization based on the 1980s Japanese orchid breeding protocol, FinOps energy throttling (CPU/GPU), and Voigt elasticity tensor matrices operating entirely in user-grade RAM.
