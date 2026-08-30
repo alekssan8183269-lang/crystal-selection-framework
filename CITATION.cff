@@ -1,12 +1,12 @@
 cff-version: 1.0.0
 message: "If you use this framework in your research, please cite it as below."
-authors:
+authors: "Moiseenko Aleksandr",
   - alias: "alekssan8183269-lang"
 title: "Crystal Selection Framework: Multi-Agent AI System for Semiconductor Optimization and Topological Crystal Scouting"
 version: "1.0.0"
 date-released: "2026-08-05"
 license: "GPL-3.0"
-repository-code: "https://github.com"
+repository-code: "https://github.com/alekssan8183269-lang/crystal-selection-framework"
 keywords:
   - "crystal selection"
   - "multi-agent systems"
