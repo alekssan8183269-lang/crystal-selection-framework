@@ -1,0 +1,83 @@
+{
+    "project": "Kamennaya Selekciya (Japan Orchid Protocol 1980)",
+    "execution_info": {
+        "calculation_time_sec": 13.1061,
+        "supercomputer_energy_kwh": 0.004369,
+        "estimated_cost_rub": 0.0284,
+        "verdict": "🔥 Экономия бюджета 99%! Алгоритм гладкой секущей и кэш RAM сберегли ваты."
+    },
+    "top_mutations_vault": [
+        {
+            "strain_id": 1,
+            "iteration_born": 2000000,
+            "integrity": 100.0,
+            "colkost": 0.0,
+            "energy_mj": 1.42,
+            "doped_element": "B (Бор)",
+            "status": "🌸 Супер-камень! Успешная селекция с примесью B (Бор)"
+        },
+        {
+            "strain_id": 2,
+            "iteration_born": 3000000,
+            "integrity": 100.0,
+            "colkost": 0.0,
+            "energy_mj": 2.6,
+            "doped_element": "B (Бор)",
+            "status": "🌸 Супер-камень! Успешная селекция с примесью B (Бор)"
+        },
+        {
+            "strain_id": 3,
+            "iteration_born": 4000000,
+            "integrity": 100.0,
+            "colkost": 0.0,
+            "energy_mj": 4.11,
+            "doped_element": "Ti (Титан)",
+            "status": "🌸 Супер-камень! Успешная селекция с примесью Ti (Титан)"
+        },
+        {
+            "strain_id": 4,
+            "iteration_born": 5000000,
+            "integrity": 100.0,
+            "colkost": 0.0,
+            "energy_mj": 5.93,
+            "doped_element": "B (Бор)",
+            "status": "🌸 Супер-камень! Успешная селекция с примесью B (Бор)"
+        },
+        {
+            "strain_id": 5,
+            "iteration_born": 2000000,
+            "integrity": 97.09758888113414,
+            "colkost": 0.0,
+            "energy_mj": 1.42,
+            "doped_element": "S (Сера)",
+            "status": "🌸 Супер-камень! Успешная селекция с примесью S (Сера)"
+        },
+        {
+            "strain_id": 6,
+            "iteration_born": 3000000,
+            "integrity": 92.06454648382862,
+            "colkost": 0.0,
+            "energy_mj": 2.6,
+            "doped_element": "S (Сера)",
+            "status": "🌸 Супер-камень! Успешная селекция с примесью S (Сера)"
+        },
+        {
+            "strain_id": 7,
+            "iteration_born": 4000000,
+            "integrity": 88.28348682600739,
+            "colkost": 1.94919076064717,
+            "energy_mj": 4.11,
+            "doped_element": "S (Сера)",
+            "status": "🌸 Супер-камень! Успешная селекция с примесью S (Сера)"
+        },
+        {
+            "strain_id": 8,
+            "iteration_born": 5000000,
+            "integrity": 88.09414387868762,
+            "colkost": 3.4179245584814737,
+            "energy_mj": 5.93,
+            "doped_element": "S (Сера)",
+            "status": "🌸 Супер-камень! Успешная селекция с примесью S (Сера)"
+        }
+    ]
+}
